@@ -1,0 +1,6 @@
+{
+  "name": "TableGenius",
+  "description": "AI-powered university timetable recommendation service for university students preparing for course registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
